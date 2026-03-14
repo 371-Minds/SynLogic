@@ -23,7 +23,7 @@
 
 # SynLogic
 
-This repository contains the code and data for SynLogic, a comprehensive logical reasoning data synthesis framework that generates diverse, verifiable reasoning data at scale. Our work addresses the critical gap in high-quality logical reasoning training data for developing general reasoning capabilities in Large Language Models (LLMs).
+This repository contains the code and data for SynLogic, a comprehensive logical reasoning data synthesis framework that generates diverse, verifiable reasoning data at scale. Our work addresses the critical gap in high-quality logical reasoning training data for developing general reasoning capabilities in Large Language Models (LLMs), including use cases in social education and gaming.
 
 <p align="center">
   <img src="assets/main.jpg" alt="Laser main figure">
@@ -40,7 +40,7 @@ This repository contains the code and data for SynLogic, a comprehensive logical
 ## 📋 Overview
 
 **SynLogic** is a data synthesis framework and comprehensive dataset that:
-- 📊 **Covers 35 diverse logical reasoning tasks** including Sudoku, Game of 24, Cipher, Arrow Maze, and more
+- 📊 **Covers 35 diverse logical reasoning tasks** including Sudoku, Game of 24, Cipher, Arrow Maze, and more for social education and gaming scenarios
 - 🎯 **Enables controllable difficulty synthesis** with adjustable parameters for each task
 - ✅ **Provides verifiable rewards** through rule-based verification for RL training
 - 🚀 **Achieves SOTA performance** among open-source datasets, surpassing DeepSeek-R1-Distill-Qwen-32B by 6 points on BBEH
@@ -49,7 +49,7 @@ This repository contains the code and data for SynLogic, a comprehensive logical
 - **Scalable Data Generation**: Unlimited synthesis with controllable difficulty levels
 - **Comprehensive Task Coverage**: 35 distinct logical reasoning tasks with custom generators and verifiers
 - **RL-Ready**: All examples can be verified by simple rules, making them ideal for reinforcement learning
-- **Cross-Domain Transfer**: Strong generalization to mathematical and coding domains
+- **Cross-Domain Transfer**: Strong generalization to mathematical, coding, social education, and gaming use cases
 
 ## 🚀 Quick Start
 
